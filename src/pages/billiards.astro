@@ -1,3 +1,7 @@
+---
+import "../styles/style.scss";
+---
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -9,26 +13,25 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/main.js" defer></script>
+  <script src="/js/main.js" defer></script>
 </head>
 <body>
 
   <!-- ============ Header ============ -->
   <header class="l-header js-header">
     <div class="l-header__inner">
-      <a class="c-logo l-header__logo" href="index.html" aria-label="UP Village トップへ">
-        <img src="images/logo.svg" alt="">
+      <a class="c-logo l-header__logo" href="/" aria-label="UP Village トップへ">
+        <img src="/images/logo.svg" alt="">
       </a>
       <nav class="l-header__nav" id="global-nav" aria-label="グローバルナビゲーション">
         <ul class="l-header__list">
-          <li class="l-header__item"><a class="l-header__link" href="index.html">ホーム</a></li>
-          <li class="l-header__item"><a class="l-header__link" href="index.html#commitment">こだわり</a></li>
+          <li class="l-header__item"><a class="l-header__link" href="/">ホーム</a></li>
+          <li class="l-header__item"><a class="l-header__link" href="/#commitment">こだわり</a></li>
           <li class="l-header__item l-header__item--has-sub">
-            <a class="l-header__link" href="index.html#pickup" aria-haspopup="true">カテゴリー</a>
+            <a class="l-header__link" href="/#pickup" aria-haspopup="true">カテゴリー</a>
             <ul class="l-header__sub">
-              <li><a class="l-header__sub-link" href="billiards.html">ビリヤードアイテム</a></li>
-              <li><a class="l-header__sub-link" href="clock/index.html">置き時計</a></li>
+              <li><a class="l-header__sub-link" href="/billiards/">ビリヤードアイテム</a></li>
+              <li><a class="l-header__sub-link" href="/clock/">置き時計</a></li>
             </ul>
           </li>
         </ul>
@@ -49,7 +52,7 @@
       <div class="l-inner">
         <h1 class="u-sr-only">ビリヤードアイテム</h1>
         <figure class="p-feature-hero__figure c-parallax js-parallax">
-          <img class="c-parallax__img" src="images/billiards-hero.jpg" alt="ビリヤードのプレーギアが並ぶ様子" width="1600" height="700">
+          <img class="c-parallax__img" src="/images/billiardsMain.webp" alt="ビリヤードのプレーギアが並ぶ様子" width="1600" height="700">
         </figure>
         <p class="p-feature-hero__catch">3Dプリントの自由な発想と機能美を、<br>あなたのプレーギアに。</p>
       </div>
@@ -68,7 +71,7 @@
       <!-- 1. 画像が左端まで届くガイド -->
       <div class="p-lineup__guide p-lineup__guide--visual">
         <figure class="p-lineup__visual c-reveal">
-          <img class="p-lineup__visual-img" src="images/guide-01.jpg" alt="" width="800" height="600" loading="lazy">
+          <img class="p-lineup__visual-img" src="/images/coreSeries.webp" alt="" width="800" height="600" loading="lazy">
         </figure>
         <div class="p-lineup__guide-body">
           <h3 class="p-lineup__guide-title">チョークを最後まで使い切りたい</h3>
@@ -77,7 +80,7 @@
             <li>
               <article class="c-product c-product--card">
                 <a class="c-product__figure" href="#" tabindex="-1" aria-hidden="true">
-                  <img class="c-product__img" src="images/product-01.jpg" alt="" width="800" height="600" loading="lazy">
+                  <img class="c-product__img" src="/images/coreSeries.webp" alt="" width="800" height="600" loading="lazy">
                 </a>
                 <div class="c-product__body">
                   <span class="c-tag">Bottom up Case</span>
@@ -96,7 +99,7 @@
             <li>
               <article class="c-product c-product--card">
                 <a class="c-product__figure" href="#" tabindex="-1" aria-hidden="true">
-                  <img class="c-product__img" src="images/product-06.jpg" alt="" width="800" height="600" loading="lazy">
+                  <img class="c-product__img" src="/images/snapChalkHolder.webp" alt="" width="800" height="600" loading="lazy">
                 </a>
                 <div class="c-product__body">
                   <span class="c-tag">Bottom up Case</span>
@@ -115,7 +118,7 @@
             <li>
               <article class="c-product c-product--card">
                 <a class="c-product__figure" href="#" tabindex="-1" aria-hidden="true">
-                  <img class="c-product__img" src="images/product-07.jpg" alt="" width="800" height="600" loading="lazy">
+                  <img class="c-product__img" src="/images/hangingChalkCase.webp" alt="" width="800" height="600" loading="lazy">
                 </a>
                 <div class="c-product__body">
                   <span class="c-tag">Bottom up Case</span>
@@ -143,7 +146,7 @@
           <div class="p-lineup__guide-product">
             <article class="c-product c-reveal">
               <a class="c-product__figure" href="#" tabindex="-1" aria-hidden="true">
-                <img class="c-product__img" src="images/product-08.jpg" alt="" width="800" height="600" loading="lazy">
+                <img class="c-product__img" src="/images/snapChalkHolder.webp" alt="" width="800" height="600" loading="lazy">
               </a>
               <div class="c-product__body">
                 <span class="c-tag">Bottom up Case</span>
@@ -168,7 +171,7 @@
           <div class="p-lineup__guide-product u-pc-only">
             <article class="c-product c-reveal">
               <a class="c-product__figure" href="#" tabindex="-1" aria-hidden="true">
-                <img class="c-product__img" src="images/product-09.jpg" alt="" width="800" height="600" loading="lazy">
+                <img class="c-product__img" src="/images/coreSeries.webp" alt="" width="800" height="600" loading="lazy">
               </a>
               <div class="c-product__body">
                 <span class="c-tag">Bottom up Case</span>
@@ -191,7 +194,7 @@
     <!-- ============ Styling & Color ============ -->
     <section class="p-styling">
       <figure class="p-styling__visual c-parallax js-parallax">
-        <img class="c-parallax__img" src="images/styling.jpg" alt="" width="1600" height="500" loading="lazy">
+        <img class="c-parallax__img" src="/images/hangingChalkCase.webp" alt="" width="1600" height="500" loading="lazy">
       </figure>
       <div class="l-inner">
         <header class="c-section-title">
@@ -312,7 +315,7 @@
           <div>
             <p class="l-footer__nav-title">ホーム</p>
             <ul>
-              <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="index.html#commitment">UP Villageのものづくり</a></li>
+              <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="/#commitment">UP Villageのものづくり</a></li>
               <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="#company">会社概要</a></li>
               <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="#contact">お問い合わせ</a></li>
               <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="#faq">FAQ</a></li>
@@ -321,16 +324,16 @@
           <div>
             <p class="l-footer__nav-title">商品紹介</p>
             <ul>
-              <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="index.html#pickup">ビリヤードアイテム</a></li>
-              <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="index.html#pickup">置き時計</a></li>
+              <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="/billiards/">ビリヤードアイテム</a></li>
+              <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="/clock/">置き時計</a></li>
             </ul>
           </div>
         </nav>
       </div>
 
       <div class="l-footer__sub">
-        <a class="c-logo c-logo--lg" href="index.html" aria-label="UP Village トップへ">
-          <img src="images/logo.svg" alt="">
+        <a class="c-logo c-logo--lg" href="/" aria-label="UP Village トップへ">
+          <img src="/images/logo.svg" alt="">
         </a>
         <div>
           <ul class="l-footer__sns">

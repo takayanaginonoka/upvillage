@@ -1,3 +1,7 @@
+---
+import "../styles/style.scss";
+---
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -9,26 +13,25 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
+    <script src="/js/main.js" defer></script>
 </head>
 <body>
 
     <!-- ============ Header ============ -->
     <header class="l-header js-header">
         <div class="l-header__inner">
-            <a class="c-logo l-header__logo" href="index.html" aria-label="UP Village トップへ">
-                <img src="images/logo.svg" alt="">
+            <a class="c-logo l-header__logo" href="/" aria-label="UP Village トップへ">
+                <img src="/images/logo.svg" alt="">
             </a>
             <nav class="l-header__nav" id="global-nav" aria-label="グローバルナビゲーション">
                 <ul class="l-header__list">
-                    <li class="l-header__item"><a class="l-header__link" href="index.html">ホーム</a></li>
-                    <li class="l-header__item"><a class="l-header__link" href="index.html#commitment">こだわり</a></li>
+                    <li class="l-header__item"><a class="l-header__link" href="/">ホーム</a></li>
+                    <li class="l-header__item"><a class="l-header__link" href="/#commitment">こだわり</a></li>
                     <li class="l-header__item l-header__item--has-sub">
-                        <a class="l-header__link" href="index.html#pickup" aria-haspopup="true">カテゴリー</a>
+                        <a class="l-header__link" href="/#pickup" aria-haspopup="true">カテゴリー</a>
                         <ul class="l-header__sub">
-                            <li><a class="l-header__sub-link" href="billiards.html">ビリヤードアイテム</a></li>
-                            <li><a class="l-header__sub-link" href="clock/index.html">置き時計</a></li>
+                            <li><a class="l-header__sub-link" href="/billiards/">ビリヤードアイテム</a></li>
+                            <li><a class="l-header__sub-link" href="/clock/">置き時計</a></li>
                         </ul>
                     </li>
                 </ul>
@@ -49,7 +52,7 @@
             <div class="l-inner">
                 <h1 class="u-sr-only">ビリヤードアイテム</h1>
                 <figure class="p-feature-hero__figure c-parallax js-parallax">
-                    <img class="c-parallax__img" src="images/billiards-hero.jpg" alt="ビリヤードのプレーギアが並ぶ様子" width="1600" height="700">
+                    <img class="c-parallax__img" src="/images/billiardsMain.webp" alt="ビリヤードのプレーギアが並ぶ様子" width="1600" height="700">
                 </figure>
                 <p class="p-feature-hero__catch">3Dプリントの自由な発想と機能美を、<br>あなたのプレーギアに。</p>
             </div>
@@ -229,7 +232,7 @@
                     <div>
                         <p class="l-footer__nav-title">ホーム</p>
                         <ul>
-                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="index.html#commitment">UP Villageのものづくり</a></li>
+                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="/#commitment">UP Villageのものづくり</a></li>
                             <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="#company">会社概要</a></li>
                             <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="#contact">お問い合わせ</a></li>
                             <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="#faq">FAQ</a></li>
@@ -238,16 +241,16 @@
                     <div>
                         <p class="l-footer__nav-title">商品紹介</p>
                         <ul>
-                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="index.html#pickup">ビリヤードアイテム</a></li>
-                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="index.html#pickup">置き時計</a></li>
+                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="/billiards/">ビリヤードアイテム</a></li>
+                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="/clock/">置き時計</a></li>
                         </ul>
                     </div>
                 </nav>
             </div>
 
             <div class="l-footer__sub">
-                <a class="c-logo c-logo--lg" href="index.html" aria-label="UP Village トップへ">
-                    <img src="images/logo.svg" alt="">
+                <a class="c-logo c-logo--lg" href="/" aria-label="UP Village トップへ">
+                    <img src="/images/logo.svg" alt="">
                 </a>
                 <div>
                     <ul class="l-footer__sns">
