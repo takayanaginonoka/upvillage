@@ -13,5 +13,8 @@
   },
   "dependencies": {
     "astro": "^7.5.2"
+  },
+  "devDependencies": {
+    "sass-embedded": "^1.109.0"
   }
 }

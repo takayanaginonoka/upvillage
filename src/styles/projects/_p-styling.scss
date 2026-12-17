@@ -1,0 +1,92 @@
+@use '../foundation' as *;
+
+$chips: (
+  'dark-red': #8c1d18,
+  'red': #d9261c,
+  'orange': #ee7a12,
+  'olive': #8a9a2b,
+  'navy': #1f2f5a,
+  'gray': #8c8a85,
+  'black': #3a3a38,
+  'sakura': #f2b5b0,
+  'apple-green': #c7dc3b,
+  'ice-blue': #8fd6cc
+);
+
+.p-styling {
+  padding-block: space(10) space(16);
+
+  @include pc {
+    padding-block: 0 space(20);
+  }
+
+  // PC のみ、全幅の画像
+  &__visual {
+    margin-bottom: space(12);
+    background-color: $color-bg-deep;
+    aspect-ratio: 4 / 3;
+
+    @include pc {
+      margin-bottom: space(24);
+      aspect-ratio: 16 / 5;
+    }
+  }
+
+  &__lead {
+    margin-top: -#{space(4)};
+    font-size: 16px;
+
+    @include pc {
+      margin-top: -#{space(6)};
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: space(5) space(3);
+    margin-top: space(8);
+
+    @include pc {
+      grid-template-columns: repeat(5, space(28));
+      gap: space(8) space(6);
+      margin-top: space(12);
+    }
+  }
+
+  &__item {
+    text-align: center;
+  }
+
+  &__chip {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    border-radius: space(1);
+    // 革のしぼのような、ごくうすい陰影
+    background-image: linear-gradient(135deg, rgba(#fff, 0.14), rgba(#000, 0.12));
+    background-blend-mode: soft-light;
+    transition: transform 0.5s $ease-out;
+
+    @each $name, $color in $chips {
+      &--#{$name} {
+        background-color: $color;
+      }
+    }
+  }
+
+  &__item:hover &__chip {
+    transform: translateY(-#{space(1)});
+  }
+
+  &__name {
+    margin-top: space(2);
+    font-size: 16px;
+    line-height: 1.5;
+    color: $color-sub;
+
+    @include pc {
+      font-size: 16px;
+    }
+  }
+}

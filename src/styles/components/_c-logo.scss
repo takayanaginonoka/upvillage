@@ -1,0 +1,48 @@
+@use '../foundation' as *;
+
+.c-logo {
+  width: 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: space(2);
+
+  &__mark {
+    display: grid;
+    place-items: center;
+    width: space(9);
+    height: space(9);
+    font-family: $font-en;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.1;
+    text-align: center;
+    color: $color-white;
+    background-color: $color-accent;
+    border-radius: 50% 50% 50% space(1);
+    transition: transform 0.6s $ease-spring;
+  }
+
+  &:hover &__mark {
+    transform: translateY(-#{space(1)}) rotate(-12deg);
+  }
+
+  &__text {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+  }
+
+  &--lg &__mark {
+    width: space(12);
+    height: space(12);
+    font-size: 16px;
+  }
+
+  &--lg &__text {
+    font-size: 32px;
+
+    @include pc {
+      font-size: 40px;
+    }
+  }
+}

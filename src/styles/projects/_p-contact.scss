@@ -1,0 +1,138 @@
+@use '../foundation' as *;
+
+// ==========================================================
+// CONTACT: 右側の画像カラムが、左右で逆向きに流れ続ける
+// ==========================================================
+.p-contact {
+  padding-block: space(10) space(24);
+
+  @include pc {
+    padding-block: space(10) space(32);
+  }
+
+  &__card {
+    overflow: hidden;
+    background-color: #efecd9;
+    border-radius: space(4);
+
+    @include pc {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: space(80);
+    }
+  }
+
+  &__body {
+    padding: space(8) space(6);
+
+    @include pc {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: space(12) space(14);
+    }
+  }
+
+  &__text {
+    margin-bottom: space(6);
+    font-size: 16px;
+    line-height: 2;
+  }
+
+  &__media {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: space(3);
+    height: space(72);
+    padding: space(3);
+    overflow: hidden;
+    background-color: $color-white;
+
+    @include pc {
+      // 画像の高さがカードの高さに影響しないよう、カラムは絶対配置にする
+      position: relative;
+      display: block;
+      height: auto;
+      padding: 0;
+    }
+  }
+
+  &__col {
+    overflow: hidden;
+
+    @include pc {
+      position: absolute;
+      top: space(4);
+      bottom: space(4);
+      left: space(4);
+      width: calc(50% - #{space(6)});
+    }
+  }
+
+  &__col--down {
+    @include pc {
+      left: calc(50% + #{space(2)});
+    }
+  }
+
+  &__track {
+    animation: contact-up 28s linear infinite;
+  }
+
+  &__col--down &__track {
+    animation-name: contact-down;
+    animation-duration: 34s;
+  }
+
+  &__img-wrap {
+    margin-bottom: space(3);
+    overflow: hidden;
+    background-color: $color-bg-deep;
+    border-radius: space(1);
+    aspect-ratio: 4 / 5;
+
+    @include pc {
+      margin-bottom: space(4);
+    }
+
+    &:nth-child(3n + 2) {
+      aspect-ratio: 1;
+    }
+
+    &:nth-child(3n) {
+      aspect-ratio: 3 / 4;
+    }
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @include reduced-motion {
+    &__track {
+      animation: none;
+    }
+  }
+}
+
+@keyframes contact-up {
+  from {
+    transform: translateY(0);
+  }
+
+  to {
+    transform: translateY(-50%);
+  }
+}
+
+@keyframes contact-down {
+  from {
+    transform: translateY(-50%);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}

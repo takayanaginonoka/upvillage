@@ -1,0 +1,166 @@
+@use '../foundation' as *;
+
+// ==========================================================
+// こだわり
+//  PC: 見出し + 画像を左に固定し、テキストだけがスクロール
+//  SP: 画像を固定し、その上をテキストカードが通り過ぎる
+//  point が切り替わると、画像がじんわり切り替わる(.is-active)
+// ==========================================================
+.p-commitment {
+  padding-block: space(20) space(10);
+
+  @include pc {
+    padding-block: space(24) space(20);
+  }
+
+  &__body {
+    display: grid;
+
+    @include pc {
+      grid-template-columns: 5fr 6fr;
+      gap: space(16);
+      align-items: start;
+    }
+  }
+
+  // SP は side と list を同じセルに重ねる
+  &__side,
+  &__list {
+    grid-area: 1 / 1;
+
+    @include pc {
+      grid-area: auto;
+    }
+  }
+
+  // 見出し + 画像をひとまとめにして固定
+  &__side {
+    position: sticky;
+    top: space(20);
+    align-self: start;
+
+    @include pc {
+      top: space(24);
+    }
+  }
+
+  &__media {
+    position: relative;
+    height: 60vh;
+    height: 60svh;
+    overflow: hidden;
+    background-color: $color-bg-deep;
+    border-radius: space(1);
+
+    @include pc {
+      height: auto;
+      aspect-ratio: 4 / 5;
+      max-height: calc(100vh - #{space(64)});
+    }
+  }
+
+  // 重ねた画像を opacity でじんわり切り替える
+  &__img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.2s ease;
+
+    &.is-active {
+      opacity: 1;
+    }
+
+    @include reduced-motion {
+      transition: none;
+    }
+  }
+
+  &__list {
+    position: relative;
+    z-index: 1;
+
+    @include pc {
+      padding-block: space(20);
+    }
+  }
+
+  &__item {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding-bottom: space(8);
+
+    @include pc {
+      align-items: center;
+      min-height: 80vh;
+      padding-right: space(20);
+      padding-bottom: 0;
+    }
+  }
+
+  // SP: 画像の上を通るカード
+  &__content {
+    position: relative;
+    width: 100%;
+    padding: space(6) space(5);
+    background-color: rgba($color-bg, 0.92);
+    border-radius: space(2);
+    -webkit-backdrop-filter: blur(space(2));
+    backdrop-filter: blur(space(2));
+
+    @include pc {
+      position: static;
+      width: auto;
+      padding: 0;
+      background: none;
+      border-radius: 0;
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+
+  &__num {
+    position: absolute;
+    top: space(4);
+    right: space(5);
+    font-family: $font-en;
+    font-size: 40px;
+    font-weight: 300;
+    line-height: 1;
+    color: $color-text;
+
+    @include pc {
+      top: 50%;
+      right: 0;
+      font-size: 48px;
+      transform: translateY(-50%);
+    }
+  }
+
+  &__title {
+    padding-right: space(14);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.7;
+
+    @include pc {
+      padding-right: 0;
+      font-size: 20px;
+    }
+  }
+
+  &__text {
+    margin-top: space(5);
+    font-size: 16px;
+    line-height: 2;
+
+    & + & {
+      margin-top: space(3);
+    }
+  }
+}

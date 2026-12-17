@@ -1,0 +1,24 @@
+@use '../foundation' as *;
+
+// 枠の中で画像がスクロールに合わせてゆっくり動く(--parallax: 0 → 1 は JS が設定)
+.c-parallax {
+  position: relative;
+  overflow: hidden;
+
+  &__img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    max-width: none;
+    height: 120%;
+    object-fit: cover;
+    // 枠の高さの20%ぶん、下→上へ動く
+    transform: translateY(calc(var(--parallax, 0) * -16.667%));
+    will-change: transform;
+
+    @include reduced-motion {
+      transform: none;
+    }
+  }
+}

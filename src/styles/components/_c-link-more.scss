@@ -1,0 +1,42 @@
+@use '../foundation' as *;
+
+.c-link-more {
+  display: inline-flex;
+  align-items: center;
+  gap: space(3);
+  font-family: $font-en;
+  font-size: 16px;
+  letter-spacing: 0.1em;
+
+  &__icon {
+    display: grid;
+    place-items: center;
+    width: space(6);
+    height: space(6);
+    overflow: hidden;
+    border: 1px solid $color-text;
+    border-radius: 50%;
+    transition: background-color 0.4s, transform 0.5s $ease-spring;
+  }
+
+  &__arrow {
+    width: space(3);
+    height: space(3);
+    transition: transform 0.5s $ease-spring;
+  }
+
+  &:hover &__icon {
+    background-color: $color-accent;
+    border-color: $color-accent;
+    transform: scale(1.2);
+  }
+
+  &:hover &__arrow {
+    transform: translateX(space(1));
+  }
+
+  &--center {
+    display: flex;
+    justify-content: center;
+  }
+}

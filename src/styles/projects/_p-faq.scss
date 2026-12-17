@@ -1,0 +1,94 @@
+@use '../foundation' as *;
+
+.p-faq {
+  padding-block: space(10) space(20);
+
+  @include pc {
+    padding-block: space(12) space(32);
+  }
+
+  &__layout {
+    display: grid;
+    gap: space(10);
+
+    @include pc {
+      grid-template-columns: 1fr 2fr;
+      align-items: start;
+    }
+  }
+
+  &__list {
+    border-top: 1px solid $color-line;
+  }
+
+  &__item {
+    border-bottom: 1px solid $color-line;
+  }
+
+  &__q {
+    display: flex;
+    align-items: center;
+    gap: space(3);
+    padding-block: space(4);
+    font-size: 16px;
+    cursor: pointer;
+  }
+
+  &__q-icon {
+    flex: none;
+    width: space(5);
+    font-family: $font-en;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  &__q-text {
+    flex: 1;
+  }
+
+  // + が開閉で × に回る(操作に応答するモーション)
+  &__toggle {
+    position: relative;
+    flex: none;
+    width: space(3);
+    height: space(3);
+    transition: transform 0.5s $ease-spring;
+
+    &::before,
+    &::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 0;
+      width: 100%;
+      height: 1px;
+      background-color: $color-text;
+    }
+
+    &::after {
+      transform: rotate(90deg);
+    }
+  }
+
+  &__item.is-open &__toggle {
+    transform: rotate(135deg);
+  }
+
+  // 開閉アニメーション(0.3s)は JS(Web Animations)で高さを動かす
+  &__a {
+    overflow: hidden;
+    padding: 0 space(8) space(5) space(8);
+    font-size: 16px;
+    line-height: 2;
+    color: $color-sub;
+  }
+
+  // ボタンは中央揃え
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: space(6);
+    margin-top: space(10);
+  }
+}

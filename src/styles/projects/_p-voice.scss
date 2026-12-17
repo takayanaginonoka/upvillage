@@ -1,0 +1,54 @@
+@use '../foundation' as *;
+
+.p-voice {
+  padding-block: space(10) space(20);
+
+  @include pc {
+    padding-block: space(12) space(32);
+  }
+
+  &__list {
+    display: grid;
+    gap: space(6);
+
+    @include pc {
+      grid-template-columns: repeat(3, 1fr);
+      gap: space(10);
+    }
+  }
+
+  &__card {
+    padding: space(8) space(6);
+    background-color: $color-white;
+    // 二重線の枠
+    box-shadow: inset 0 0 0 4px $color-bg, inset 0 0 0 5px $color-text;
+    border-radius: space(1);
+    transition: transform 0.7s $ease-spring;
+    border-radius: 20px 20px 20px 0;
+
+    // 遊び心: カードを少しずつ傾けて置き、ホバーでぴしっと揃う
+    &:nth-child(odd) {
+      transform: rotate(-1.5deg);
+      border-radius: 20px 20px 0 20px;
+    }
+
+    &:nth-child(even) {
+      transform: rotate(1deg);
+    }
+
+    &:hover {
+      transform: rotate(0) translateY(-#{space(2)});
+    }
+  }
+
+  &__name {
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  &__text {
+    margin-top: space(3);
+    font-size: 16px;
+    line-height: 2;
+  }
+}

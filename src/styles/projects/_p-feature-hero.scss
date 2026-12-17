@@ -1,0 +1,34 @@
+@use '../foundation' as *;
+
+// 特設ページのヒーロー(画像 + キャッチコピー)
+.p-feature-hero {
+  padding-top: space(20);
+
+  @include pc {
+    padding-top: space(16);
+  }
+
+  &__figure {
+    overflow: hidden;
+    background-color: $color-bg-deep;
+    border-radius: space(2);
+    aspect-ratio: 4 / 3;
+
+    @include pc {
+      aspect-ratio: 16 / 7;
+    }
+  }
+
+  &__catch {
+    margin-top: space(8);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.9;
+    letter-spacing: 0.08em;
+
+    @include pc {
+      margin-top: space(12);
+      font-size: 22px;
+    }
+  }
+}

@@ -1,0 +1,20 @@
+@use '../foundation' as *;
+
+.c-tag {
+  display: inline-block;
+  padding: 0 space(2);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.8;
+  letter-spacing: 0.04em;
+  color: $color-white;
+  background-color: $color-accent;
+  border-radius: space(1);
+  transform-origin: left bottom;
+
+  &--news {
+    font-family: $font-base;
+    font-size: 16px;
+    font-weight: 500;
+  }
+}

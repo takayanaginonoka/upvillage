@@ -1,0 +1,12 @@
+@use '../foundation' as *;
+
+.l-inner {
+  width: 100%;
+  max-width: $inner-width + space(20);
+  margin-inline: auto;
+  padding-inline: space(5);
+
+  @include pc {
+    padding-inline: space(10);
+  }
+}

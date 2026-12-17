@@ -1,0 +1,41 @@
+// ==========================================================
+// UP Village  style.scss
+// 余白: 4px ルール(space() 関数) / クラス: BEM
+// 接頭辞  l-: レイアウト  c-: コンポーネント  p-: プロジェクト固有
+//         u-: ユーティリティ  js-: JS フック  is-: 状態
+// ==========================================================
+
+// Foundation
+@use 'foundation/reset';
+@use 'foundation/base';
+
+// Layout
+@use 'layout/l-inner';
+@use 'layout/l-header';
+@use 'layout/l-footer';
+
+// Component
+@use 'components/c-logo';
+@use 'components/c-section-title';
+@use 'components/c-tag';
+@use 'components/c-link-more';
+@use 'components/c-product';
+@use 'components/c-parallax';
+
+// Project
+@use 'projects/p-mv';
+@use 'projects/p-concept';
+@use 'projects/p-commitment';
+@use 'projects/p-pickup';
+@use 'projects/p-marquee';
+@use 'projects/p-guide';
+@use 'projects/p-voice';
+@use 'projects/p-faq';
+@use 'projects/p-news';
+
+// Project: 特設ページ(ビリヤード)
+@use 'projects/p-feature-hero';
+@use 'projects/p-lineup';
+@use 'projects/p-styling';
+@use 'projects/p-order';
+@use 'projects/p-contact';

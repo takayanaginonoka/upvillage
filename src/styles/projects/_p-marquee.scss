@@ -1,0 +1,41 @@
+@use '../foundation' as *;
+
+.p-marquee {
+  overflow: hidden;
+  padding-block: space(10);
+  white-space: nowrap;
+
+  @include pc {
+    padding-block: space(16);
+  }
+
+  &__track {
+    display: flex;
+    width: max-content;
+    animation: marquee-flow 40s linear infinite;
+
+    @include reduced-motion {
+      animation: none;
+    }
+  }
+
+  &__item {
+    padding-right: space(8);
+    font-family: $font-en;
+    font-size: 56px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: $color-marquee;
+
+    @include pc {
+      font-size: 112px;
+    }
+  }
+
+}
+
+@keyframes marquee-flow {
+  to {
+    transform: translateX(-50%);
+  }
+}

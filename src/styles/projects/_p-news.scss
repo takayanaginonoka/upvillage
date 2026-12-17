@@ -1,0 +1,66 @@
+@use '../foundation' as *;
+
+.p-news {
+  padding-block: space(10) space(24);
+
+  @include pc {
+    padding-block: space(12) space(40);
+  }
+
+  &__layout {
+    display: grid;
+    gap: space(8);
+
+    @include pc {
+      grid-template-columns: 1fr 2fr;
+      align-items: start;
+    }
+  }
+
+  &__list {
+    border-top: 1px solid $color-line;
+  }
+
+  &__link {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: space(2) space(3);
+    padding-block: space(5);
+    border-bottom: 1px solid $color-line;
+
+    @include pc {
+      gap: space(2) space(5);
+    }
+  }
+
+  &__date {
+    font-size: 16px;
+    color: $color-sub;
+  }
+
+  &__title {
+    grid-column: 1 / 3;
+    font-size: 16px;
+    font-weight: 700;
+
+  }
+
+  &__chevron {
+    grid-row: 1 / 3;
+    grid-column: 3;
+    width: space(4);
+    color: $color-sub;
+    transition: transform 0.5s $ease-spring;
+
+  }
+
+  &__link:hover &__chevron {
+    transform: translateX(space(2));
+  }
+
+  &__more {
+    margin-top: space(10);
+    text-align: center;
+  }
+}

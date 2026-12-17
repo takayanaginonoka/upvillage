@@ -1,0 +1,29 @@
+@use 'variables' as *;
+
+// モバイルファースト。PC は min-width で上書き
+@mixin pc {
+  @media (min-width: $bp-pc) {
+    @content;
+  }
+}
+
+@mixin sp {
+  @media (max-width: #{$bp-pc - 1px}) {
+    @content;
+  }
+}
+
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: reduce) {
+    @content;
+  }
+}
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

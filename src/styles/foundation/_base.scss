@@ -1,0 +1,64 @@
+@use '../foundation' as *;
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+
+  @include reduced-motion {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: $font-base;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.9;
+  letter-spacing: 0.04em;
+  color: $color-text;
+  background-color: $color-bg;
+  overflow-x: clip;
+
+  @include pc {
+    font-size: 16px;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid $color-accent;
+  outline-offset: space(1);
+}
+
+// JS が有効なときだけ初期状態を隠す(JS無効でも内容が読める)
+.js .c-reveal {
+  opacity: 0;
+  transform: translateY(space(8)) rotate(1.5deg);
+  transition: opacity 0.9s $ease-out, transform 0.9s $ease-spring;
+
+  &.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.u-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+// 表示切り替え(デザインがPC/SPで異なる要素に使用)
+.u-pc-only {
+  @include sp {
+    display: none !important;
+  }
+}
+
+.u-sp-only {
+  @include pc {
+    display: none !important;
+  }
+}

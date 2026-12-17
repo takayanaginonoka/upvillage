@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ビリヤードアイテム｜UP Village（アップビレッジ）</title>
+    <meta name="description" content="3Dプリントの自由な発想と機能美を、あなたのプレーギアに。UP Villageのビリヤードアイテムをご紹介します。">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aboreto&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- ============ Header ============ -->
+    <header class="l-header js-header">
+        <div class="l-header__inner">
+            <a class="c-logo l-header__logo" href="index.html" aria-label="UP Village トップへ">
+                <img src="images/logo.svg" alt="">
+            </a>
+            <nav class="l-header__nav" id="global-nav" aria-label="グローバルナビゲーション">
+                <ul class="l-header__list">
+                    <li class="l-header__item"><a class="l-header__link" href="index.html">ホーム</a></li>
+                    <li class="l-header__item"><a class="l-header__link" href="index.html#commitment">こだわり</a></li>
+                    <li class="l-header__item l-header__item--has-sub">
+                        <a class="l-header__link" href="index.html#pickup" aria-haspopup="true">カテゴリー</a>
+                        <ul class="l-header__sub">
+                            <li><a class="l-header__sub-link" href="billiards.html">ビリヤードアイテム</a></li>
+                            <li><a class="l-header__sub-link" href="clock/index.html">置き時計</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </nav>
+            <button class="l-header__toggle js-header-toggle" type="button" aria-expanded="false" aria-controls="global-nav" aria-label="メニューを開く">
+                <svg class="l-header__toggle-icon" viewBox="0 0 40 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path class="l-header__toggle-snake" pathLength="100" d="M1 1H35A4.25 4.25 0 0 1 35 9.5H8A4 4 0 0 0 8 17.5H35A4.25 4.25 0 0 1 35 26H0" />
+                    <path class="l-header__toggle-cross" pathLength="100" d="M10 1L30 27M30 1L10 27" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ============ Hero ============ -->
+        <section class="p-feature-hero">
+            <div class="l-inner">
+                <h1 class="u-sr-only">ビリヤードアイテム</h1>
+                <figure class="p-feature-hero__figure c-parallax js-parallax">
+                    <img class="c-parallax__img" src="images/billiards-hero.jpg" alt="ビリヤードのプレーギアが並ぶ様子" width="1600" height="700">
+                </figure>
+                <p class="p-feature-hero__catch">3Dプリントの自由な発想と機能美を、<br>あなたのプレーギアに。</p>
+            </div>
+        </section>
+
+        <!-- ============ FAQ ============ -->
+        <section class="p-faq" id="faq">
+            <div class="l-inner">
+                <div class="p-faq__layout">
+                    <header class="c-section-title">
+                        <h2 class="c-section-title__en">FAQ</h2>
+                        <p class="c-section-title__ja">よくある質問</p>
+                    </header>
+                    <div>
+                        <div class="p-faq__list">
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">どのような支払い方法がありますか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">クレジットカード決済（Square）または銀行振込をご用意しています。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">注文後にカラーや仕様を変更できますか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">製作開始前であれば変更できる場合があります。変更をご希望の場合は、できるだけ早めにお問い合わせください。
+                                    製作開始後は、カラーや仕様の変更をお受けできない場合があります。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">掲載されていない仕様やカラーで製作してもらえますか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">商品によっては対応できる場合があります。
+                                    ご希望の内容を確認したうえで製作可否をご案内しますので、お問い合わせフォームよりお気軽にご相談ください。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">送料はいくらですか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">送料は全国一律660円/1梱包です。（ヤマト運輸「宅急便コンパクト」サイズ）
+                                    複数の商品を同時にご注文いただいた場合は、可能な範囲でまとめて発送いたします。
+                                    宅急便コンパクトサイズを超える商品や商品数量の場合は全国一律1,200円になります。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">注文してからどのくらいで発送されますか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">ご注文・お支払い確認後、通常7営業日以内を目安に発送いたします。
+                                    受注製作の商品やご注文内容によっては、通常よりお時間をいただく場合があります。その場合は事前にご案内いたします。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">商品は注文後に製作するのですか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">アップビレッジの商品は、3Dプリンターを使用して製作している商品が中心です。
+                                    基本的に、ご注文後に製作しております。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">商品写真と実物の色は同じですか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">できる限り実物に近い色で掲載していますが、お使いのスマートフォンやパソコンの画面設定、照明などによって実際の色と異なって見える場合があります。
+                                    あらかじめご了承ください。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">文字や絵柄を入れることはできますか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">文字・絵柄入れに対応している商品があります。
+                                    対応できる位置や文字数、料金などは商品によって異なりますので、各商品ページをご確認ください。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">商品表面に細かな線がありますが、不良品ですか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">3Dプリンターは材料を一層ずつ積み重ねて製作するため、表面に「積層痕」と呼ばれる細かな線が生じます。
+                                    また、製造方法の特性上、表面の質感や仕上がりに若干の個体差が生じる場合があります。
+                                    これらは3Dプリンター製品特有のものであり、使用上問題のない範囲については製品の特性としてご了承ください。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">同じ商品でも仕上がりに違いがありますか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">3Dプリンターによる製造の特性上、同じ商品でも表面の質感や細部の仕上がりなどに若干の個体差が生じる場合があります。
+                                    品質・使用上問題のない範囲での違いについては、製品の特性としてご了承ください。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">高温になる場所で使用できますか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">3Dプリンター製品は高温になる環境で変形する可能性があります。
+                                    直射日光が長時間当たる場所や、暖房器具の近く、夏場の車内など、高温になる場所での保管・使用はお避けください。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">水に濡れても大丈夫ですか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">多少の水滴が付着した場合は、乾いた柔らかい布などで早めに拭き取ってください。
+                                    水中での使用や長時間水に濡れる環境での使用は想定しておりません。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">返品・交換はできますか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">商品の不良や誤発送など、当店の責任による場合は対応いたします。
+                                    お客様のご都合による返品・交換については、商品の性質や製作状況によってお受けできない場合があります。
+                                    特にオーダー品や文字入れなど、お客様のご指定に合わせて製作した商品については、原則としてお客様都合による返品・交換はお受けできません。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">届いた商品に不具合があった場合はどうすればいいですか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">商品到着後に破損や不具合などが見つかった場合は、お問い合わせフォームよりご連絡ください。
+                                    状態を確認するため、該当箇所の写真などをお願いする場合があります。内容を確認したうえで、交換など適切に対応いたします。</p>
+                            </details>
+                            <details class="p-faq__item">
+                                <summary class="p-faq__q">
+                                    <span class="p-faq__q-icon">Q</span>
+                                    <span class="p-faq__q-text">購入前に商品について相談できますか？</span>
+                                    <span class="p-faq__toggle" aria-hidden="true"></span>
+                                </summary>
+                                <p class="p-faq__a">はい。商品選びや仕様、カラー、文字入れなど、ご不明な点がありましたらお気軽にお問い合わせください。
+                                    「このようなものは作れますか？」といった製作についてのご相談も承ります。</p>
+                            </details>
+                        </div>
+                        <div class="p-faq__actions">
+                            <a class="c-link-more u-sp-only" href="#contact">
+                                <span class="c-link-more__text">CONTACT</span>
+                                <span class="c-link-more__icon"><svg class="c-link-more__arrow" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2">
+                                        <path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5" />
+                                    </svg></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ Footer ============ -->
+    <footer class="l-footer">
+        <div class="l-inner">
+            <div class="l-footer__main">
+                <p class="l-footer__catch">
+                    <span class="l-footer__catch-line">自由な発想を、</span>
+                    <span class="l-footer__catch-line">3Dプリントで形に。</span>
+                </p>
+                <nav class="l-footer__nav" aria-label="フッターナビゲーション">
+                    <div>
+                        <p class="l-footer__nav-title">ホーム</p>
+                        <ul>
+                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="index.html#commitment">UP Villageのものづくり</a></li>
+                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="#company">会社概要</a></li>
+                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="#contact">お問い合わせ</a></li>
+                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="#faq">FAQ</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <p class="l-footer__nav-title">商品紹介</p>
+                        <ul>
+                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="index.html#pickup">ビリヤードアイテム</a></li>
+                            <li class="l-footer__nav-item"><a class="l-footer__nav-link" href="index.html#pickup">置き時計</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+
+            <div class="l-footer__sub">
+                <a class="c-logo c-logo--lg" href="index.html" aria-label="UP Village トップへ">
+                    <img src="images/logo.svg" alt="">
+                </a>
+                <div>
+                    <ul class="l-footer__sns">
+                        <li><a class="l-footer__sns-link" href="#" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="3" y="3" width="18" height="18" rx="5" />
+                                    <circle cx="12" cy="12" r="4" />
+                                    <circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" />
+                                </svg></a></li>
+                        <li><a class="l-footer__sns-link" href="#" aria-label="X"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                    <path d="M4 4l16 16M20 4 4 20" />
+                                </svg></a></li>
+                        <li><a class="l-footer__sns-link" href="#" aria-label="YouTube"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2.5" y="5.5" width="19" height="13" rx="4" />
+                                    <path d="m10 9 5 3-5 3z" fill="currentColor" />
+                                </svg></a></li>
+                        <li><a class="l-footer__sns-link" href="#" aria-label="LINE"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 3.5c-5 0-9 3.2-9 7.2 0 3.5 3 6.4 7 7l-.5 2.8 4.2-3c3.6-.8 6.3-3.4 6.3-6.8 0-4-4-7.2-8-7.2z" />
+                                </svg></a></li>
+                    </ul>
+                    <div class="l-footer__legal">
+                        <a href="#">プライバシーポリシー</a>
+                        <a href="#">特定商取引法に基づく表記</a>
+                    </div>
+                </div>
+            </div>
+
+            <p class="l-footer__copy"><small>Copyright © UP Village All Rights Reserved.</small></p>
+        </div>
+    </footer>
+
+</body>
+</html>

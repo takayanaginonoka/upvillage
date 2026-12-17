@@ -1,0 +1,151 @@
+@use '../foundation' as *;
+
+// 商品カード。デフォルトは「画像 + テキスト」を横並び(PC)
+.c-product {
+  display: grid;
+  gap: space(5);
+
+  @include pc {
+    grid-template-columns: 6fr 5fr;
+    align-items: center;
+    gap: space(16);
+  }
+
+  &--reverse {
+    @include pc {
+      grid-template-columns: 5fr 6fr;
+    }
+  }
+
+  &--reverse &__figure {
+    @include pc {
+      order: 2;
+    }
+  }
+
+  // 縦積み(2列並びで使う)
+  &--stack {
+    display: block;
+
+    @include pc {
+      display: block;
+    }
+  }
+
+  &--stack &__body {
+    margin-top: space(5);
+  }
+
+  &__figure {
+    display: block;
+    overflow: hidden;
+    background-color: $color-bg-deep;
+    border-radius: space(1);
+    aspect-ratio: 4 / 3;
+  }
+
+  &__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s $ease-out;
+  }
+
+  // ホバー時は画像がゆっくりズームするだけ
+  &:hover &__img {
+    transform: scale(1.08);
+  }
+
+  &__body {
+    display: block;
+  }
+
+  &__tag-wrap {
+    display: block;
+  }
+
+  &__series {
+    margin-top: space(2);
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  &__sub {
+    font-size: 16px;
+    color: $color-sub;
+  }
+
+  &__title {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.7;
+
+    @include pc {
+      font-size: 20px;
+    }
+  }
+
+  &__desc {
+    margin-top: space(4);
+    padding-top: space(4);
+    font-size: 16px;
+    line-height: 1.9;
+    color: $color-sub;
+    border-top: 1px solid $color-line;
+  }
+
+  &__foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: space(6);
+  }
+
+  &__price {
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+  }
+}
+
+// 特設ページの3列カード: PCでは説明文・リンクを省き、タイトル下線+価格のみ
+.c-product--card {
+  display: block;
+
+  @include pc {
+    display: block;
+  }
+
+  .c-product__body {
+    margin-top: space(4);
+  }
+
+  .c-product__title {
+    @include pc {
+      padding-bottom: space(2);
+      font-size: 16px;
+      border-bottom: 1px solid $color-text;
+    }
+  }
+
+  .c-product__price {
+    @include pc {
+      width: 100%;
+      font-size: 16px;
+      text-align: right;
+    }
+  }
+
+  .c-product__foot {
+    @include pc {
+      margin-top: space(2);
+    }
+  }
+
+  .c-product__desc,
+  .c-link-more {
+    @include pc {
+      display: none;
+    }
+  }
+}

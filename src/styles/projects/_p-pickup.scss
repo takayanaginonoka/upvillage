@@ -1,0 +1,118 @@
+@use '../foundation' as *;
+
+.p-pickup {
+  position: relative;
+  padding-block: space(16) space(10);
+
+  @include pc {
+    padding-block: space(32) space(20);
+  }
+
+  // 歯車は背景レイヤーに置き、横スクロールを防ぐ
+  &__bg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  &__gear {
+    position: absolute;
+    top: space(8);
+    right: -28vw;
+    width: 90vw;
+    max-width: space(200);
+    color: $color-gear;
+    // ゆっくり回転
+    animation: gear-rotate 90s linear infinite;
+
+    @include pc {
+      top: space(16);
+      right: -8vw;
+      width: 56vw;
+    }
+
+    @include reduced-motion {
+      animation: none;
+    }
+  }
+
+  &__inner {
+    position: relative;
+  }
+
+  &__group + &__group {
+    margin-top: space(24);
+
+    @include pc {
+      margin-top: space(40);
+    }
+  }
+
+  &__group-head {
+    margin-bottom: space(8);
+
+    @include pc {
+      margin-bottom: space(12);
+    }
+  }
+
+  &__group-title-en {
+    font-family: $font-en;
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    color: $color-sub;
+
+    @include pc {
+      font-size: 26px;
+    }
+  }
+
+  &__group-title-ja {
+    font-size: 16px;
+    color: $color-sub;
+  }
+
+  &__list {
+    display: grid;
+    gap: space(12);
+
+    @include pc {
+      gap: space(24);
+    }
+  }
+
+  &__row {
+    display: grid;
+    gap: space(12);
+
+    @include pc {
+      grid-template-columns: repeat(2, 1fr);
+      gap: space(16);
+      align-items: start;
+    }
+  }
+
+  // 2列のときは右側を少し下げて、リズムを崩す
+  &__row-item:nth-child(2) {
+    @include pc {
+      margin-top: space(16);
+    }
+  }
+
+  &__more {
+    margin-top: space(12);
+    text-align: center;
+
+    @include pc {
+      margin-top: space(16);
+    }
+  }
+}
+
+@keyframes gear-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}

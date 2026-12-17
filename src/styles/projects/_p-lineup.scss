@@ -1,0 +1,112 @@
+@use 'sass:string';
+@use '../foundation' as *;
+
+.p-lineup {
+  padding-block: space(20) space(10);
+
+  @include pc {
+    padding-block: space(28) space(16);
+  }
+
+  &__lead {
+    margin-top: -#{space(4)};
+    font-size: 16px;
+    line-height: 2;
+
+    @include pc {
+      margin-top: -#{space(6)};
+    }
+  }
+
+  // --- ガイド(悩み別の選び方) ---
+  &__guide {
+    margin-top: space(16);
+
+    @include pc {
+      margin-top: space(24);
+    }
+  }
+
+  &__guide-title {
+    margin-bottom: space(4);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.7;
+
+    @include pc {
+      margin-bottom: space(5);
+      font-size: 20px;
+    }
+  }
+
+  &__guide-text {
+    font-size: 16px;
+    line-height: 2;
+
+    @include pc {
+      margin-bottom: space(8);
+    }
+  }
+
+  // 1つ目: 画像が左端まで届くレイアウト
+  &__guide--visual {
+    @include pc {
+      display: grid;
+      grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+      gap: space(12);
+      align-items: start;
+    }
+  }
+
+  &__visual {
+    width: 90%;
+    margin-bottom: space(8);
+    overflow: hidden;
+    background-color: $color-bg-deep;
+    border-radius: 0 space(4) space(4) 0;
+    aspect-ratio: 4 / 3;
+
+    @include pc {
+      width: 100%;
+      margin-bottom: 0;
+      aspect-ratio: 3 / 4;
+    }
+  }
+
+  &__visual-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__guide-body {
+    padding-inline: space(5);
+
+    @include pc {
+      // 右端は他セクションの l-inner と揃える
+      padding-right: string.unquote('max(#{space(10)}, calc((100vw - #{$inner-width}) / 2))');
+      padding-left: 0;
+    }
+  }
+
+  &__cards {
+    display: grid;
+    gap: space(12);
+    margin-top: space(8);
+
+    @include pc {
+      grid-template-columns: repeat(3, 1fr);
+      gap: space(6);
+      margin-top: space(8);
+    }
+  }
+
+  // 2つ目以降: 商品を1点ずつ
+  &__guide-product {
+    margin-top: space(8);
+
+    @include pc {
+      margin-top: 0;
+    }
+  }
+}

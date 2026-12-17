@@ -1,0 +1,118 @@
+@use '../foundation' as *;
+
+.l-footer {
+  padding-block: space(20) space(6);
+  background-color: $color-bg-deep;
+
+  @include pc {
+    padding-block: space(24) space(8);
+  }
+
+  &__main {
+    display: grid;
+    gap: space(10);
+
+    @include pc {
+      grid-template-columns: 1fr auto;
+      align-items: start;
+    }
+  }
+
+  &__catch {
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.7;
+
+    @include pc {
+      font-size: 32px;
+    }
+  }
+
+  &__catch-line {
+    display: block;
+
+    &:last-child {
+      padding-left: space(8);
+
+      @include pc {
+        padding-left: space(16);
+      }
+    }
+  }
+
+  &__nav {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: space(10);
+    font-size: 16px;
+  }
+
+  &__nav-title {
+    margin-bottom: space(2);
+    font-weight: 500;
+  }
+
+  &__nav-item {
+    padding-block: space(1);
+  }
+
+  &__nav-link {
+    color: $color-sub;
+    transition: color 0.3s;
+
+    &:hover {
+      color: $color-text;
+    }
+  }
+
+  &__sub {
+    display: grid;
+    gap: space(6);
+    margin-top: space(16);
+
+    @include pc {
+      grid-template-columns: 1fr auto;
+      align-items: end;
+    }
+  }
+
+  &__sns {
+    display: flex;
+    gap: space(5);
+    margin-bottom: space(8);
+
+    @include pc {
+      justify-content: flex-end;
+    }
+  }
+
+  &__sns-link {
+    display: grid;
+    place-items: center;
+    width: space(10);
+    height: space(10);
+    transition: transform 0.5s $ease-spring;
+
+    &:hover {
+      transform: translateY(-#{space(2)}) rotate(-8deg);
+    }
+  }
+
+  &__legal {
+    display: flex;
+    flex-direction: column;
+    gap: space(1);
+    font-size: 12px;
+    color: $color-sub;
+
+    @include pc {
+      align-items: flex-end;
+    }
+  }
+
+  &__copy {
+    margin-top: space(10);
+    font-size: 12px;
+    color: $color-sub;
+  }
+}
